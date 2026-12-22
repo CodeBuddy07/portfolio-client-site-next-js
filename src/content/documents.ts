@@ -42,7 +42,7 @@ const sparktech: Role = {
   bullets: [
     "Architected production applications on NestJS, React Native and AWS, including S3/CDN video delivery.",
     "Shipped four React Native apps through App Store review (Momentum, Hop Across America, HRlynx, ChatterBee) and FaceSculpt AI (real-time on-device face detection) to the Play Store.",
-    "Built TermSheetGenie (VC modelling SaaS: three-phase simulation engine, five-role access), Berzerker Furrey Comics (Next.js + NestJS + Stripe storefront), MealBox and JobsiteX (marketplace with Stripe, BullMQ, Socket.IO).",
+    "Built Berzerker Furrey Comics (Next.js + NestJS + Stripe storefront), MealBox and JobsiteX (marketplace with Stripe, BullMQ, Socket.IO).",
     "JWT/OAuth2 authentication with role-based access control; event-driven back ends on Redis and BullMQ; REST APIs with webhooks, retries and idempotency keys.",
   ],
 };
@@ -101,7 +101,7 @@ export const testimonial = {
 // ---- One-page resume: the same facts, cut to what a first read needs. ----
 export const resumeDoc = {
   summary:
-    "Full stack developer who designs, builds and operates whole software products: multi-tenant SaaS, financial ERPs, real-time platforms and mobile apps. Three years across Alpha Media, SparkTech Agency and CodeMines, the studio I co-founded: 1,660 commits, 17 products in production, 5 apps on the App Store and Play Store. TypeScript end to end.",
+    "Full stack developer who designs, builds and operates whole software products: multi-tenant SaaS, financial ERPs, real-time platforms and mobile apps. Three years across Alpha Media, SparkTech Agency and CodeMines, the studio I co-founded: 1,660 commits, 16 products in production, 5 apps on the App Store and Play Store. TypeScript end to end.",
   experience: [
     { ...codemines, bullets: [codemines.bullets[1], codemines.bullets[2], codemines.bullets[3]] },
     { ...sparktech, bullets: [sparktech.bullets[1], sparktech.bullets[2], sparktech.bullets[3]] },
@@ -110,7 +110,6 @@ export const resumeDoc = {
   products: [
     ["Retail ERP / POS SaaS", "multi-tenant, NestJS + Prisma + PostgreSQL, ORM-level tenant isolation", "2026"],
     ["Wholesale Garments ERP", "integer money, FIFO costing, double-entry ledger", "2026"],
-    ["TermSheetGenie", "VC modelling SaaS with a three-phase simulation engine", "2026"],
     ["Momentum · HRlynx · ChatterBee · Hop Across America", "React Native apps on the App Store", "2025"],
   ],
   skills: skills.slice(0, 4),
@@ -123,7 +122,6 @@ export const cvDoc = {
   products: [
     ["Retail ERP / POS SaaS", "Multi-tenant point-of-sale SaaS for small shops. Tenant isolation enforced by a Prisma extension; permission catalogue; Argon2id; refresh-token family revocation; e2e tests.", "2026", "confidential"],
     ["Wholesale Garments ERP", "Integer money value object (OMR baisa), FIFO lot costing with landed cost, double-entry ledger, append-only history, per-shipment FX.", "2026", "confidential"],
-    ["TermSheetGenie", "VC and investment management SaaS: three-phase simulation engine (SAFEs, priced rounds, debt), live cap tables, five roles, 2FA.", "2026", "termsheetgenie.com"],
     ["MessBuddy", "Shared-housing platform: NestJS API, Next.js web, React Native app, super-admin; runbooks as GitHub Actions.", "2026", ""],
     ["JobsiteX", "Jobs marketplace: NestJS + Prisma API with Stripe, BullMQ, Socket.IO; React Native app with maps and in-app payments.", "2026", ""],
     ["Berzerker Furrey Comics", "Comic-book storefront: Next.js + NestJS + PostgreSQL, Stripe checkout, transactional email, admin inventory.", "2025", ""],
