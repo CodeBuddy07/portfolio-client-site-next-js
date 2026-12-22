@@ -23,8 +23,8 @@ export const capabilities = [
     n: "03",
     slug: "mobile",
     title: "Mobile apps, through store review",
-    body: "React Native and Expo apps that ship (maps, payments, real-time, on-device ML) and the backends they talk to. Five on the App Store and Play Store.",
-    items: ["Expo / NativeWind", "Stripe React Native, maps, push", "Live camera and TensorFlow pipelines", "App Store and Play Store submission"],
+    body: "React Native and Expo apps that ship (maps, payments, real-time) and the backends they talk to. Four on the App Store.",
+    items: ["Expo / NativeWind", "Stripe React Native, maps, push", "App Store and Play Store submission"],
     proof: "momentum-activity",
   },
   {

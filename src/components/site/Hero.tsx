@@ -6,7 +6,7 @@ import { HeroShell } from "./HeroShell";
 const proof = [
   { value: site.stats.commits, suffix: "", label: "commits shipped since 2024" },
   { value: site.stats.productsShipped, suffix: "", label: "products in production" },
-  { value: site.stats.storeApps, suffix: "", label: "apps on the App Store and Play Store" },
+  { value: site.stats.storeApps, suffix: "", label: "apps on the App Store" },
   { value: 3, suffix: "", label: "years shipping products end to end" },
 ];
 

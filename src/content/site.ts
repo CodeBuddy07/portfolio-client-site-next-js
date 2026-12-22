@@ -21,8 +21,8 @@ export const site = {
   stats: {
     commits: 1660,
     repos: 81,
-    productsShipped: 16,
-    storeApps: 5,
+    productsShipped: 15,
+    storeApps: 4,
   },
 } as const;
 

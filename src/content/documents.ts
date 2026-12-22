@@ -41,7 +41,7 @@ const sparktech: Role = {
   where: "Dhaka",
   bullets: [
     "Architected production applications on NestJS, React Native and AWS, including S3/CDN video delivery.",
-    "Shipped four React Native apps through App Store review (Momentum, Hop Across America, HRlynx, ChatterBee) and FaceSculpt AI (real-time on-device face detection) to the Play Store.",
+    "Shipped four React Native apps through App Store review (Momentum, Hop Across America, HRlynx, ChatterBee).",
     "Built Berzerker Furrey Comics (Next.js + NestJS + Stripe storefront), MealBox and JobsiteX (marketplace with Stripe, BullMQ, Socket.IO).",
     "JWT/OAuth2 authentication with role-based access control; event-driven back ends on Redis and BullMQ; REST APIs with webhooks, retries and idempotency keys.",
   ],
@@ -101,7 +101,7 @@ export const testimonial = {
 // ---- One-page resume: the same facts, cut to what a first read needs. ----
 export const resumeDoc = {
   summary:
-    "Full stack developer who designs, builds and operates whole software products: multi-tenant SaaS, financial ERPs, real-time platforms and mobile apps. Three years across Alpha Media, SparkTech Agency and CodeMines, the studio I co-founded: 1,660 commits, 16 products in production, 5 apps on the App Store and Play Store. TypeScript end to end.",
+    "Full stack developer who designs, builds and operates whole software products: multi-tenant SaaS, financial ERPs, real-time platforms and mobile apps. Three years across Alpha Media, SparkTech Agency and CodeMines, the studio I co-founded: 1,660 commits, 15 products in production, 4 apps on the App Store. TypeScript end to end.",
   experience: [
     { ...codemines, bullets: [codemines.bullets[1], codemines.bullets[2], codemines.bullets[3]] },
     { ...sparktech, bullets: [sparktech.bullets[1], sparktech.bullets[2], sparktech.bullets[3]] },
@@ -126,7 +126,7 @@ export const cvDoc = {
     ["JobsiteX", "Jobs marketplace: NestJS + Prisma API with Stripe, BullMQ, Socket.IO; React Native app with maps and in-app payments.", "2026", ""],
     ["Berzerker Furrey Comics", "Comic-book storefront: Next.js + NestJS + PostgreSQL, Stripe checkout, transactional email, admin inventory.", "2025", ""],
     ["Feni Blood Line", "Verified blood-donor platform for Feni District, bilingual, live emergency requests; serving the district since 2023.", "2026", "fenibloodline.com"],
-    ["Momentum · Hop Across America · HRlynx · ChatterBee", "Four React Native apps shipped through App Store review; FaceSculpt AI (on-device face detection) on the Play Store.", "2025", "App Store / Play Store"],
+    ["Momentum · Hop Across America · HRlynx · ChatterBee", "Four React Native apps shipped through App Store review.", "2025", "App Store"],
     ["SMS Gateway Agent", "Backend-free Android agent (Kotlin + React Native): rules → processors → offline queue → webhooks.", "2026", ""],
   ],
   skills,

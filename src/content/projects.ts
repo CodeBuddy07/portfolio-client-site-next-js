@@ -479,37 +479,6 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    slug: "facesculpt-ai",
-    name: "FaceSculpt AI",
-    title: "FaceSculpt AI: real-time facial analysis on mobile",
-    tagline: "Live on-device face detection that refuses a bad capture, then turns analysis into personalised guidance.",
-    kind: "mobile",
-    category: "Mobile app · AI",
-    year: 2025,
-    client: "FaceSculpt AI",
-    industry: "Health & fitness",
-    role: "Mobile engineer",
-    summary:
-      "A cross-platform React Native app that analyses facial structure from the live camera feed and delivers personalised jawline, posture and face-fitness guidance.",
-    challenge:
-      "Real-time face analysis on a phone is hard: detect a face from the live feed, confirm it's centred, visible and at the right distance, block capture until conditions are met, all without the lag that makes people give up.",
-    built: [
-      "Live face detection with framing and distance guidance, and capture gated on conditions being right.",
-      "TensorFlow-based analysis feeding AI-generated, personalised guidance.",
-      "Play Store release; iOS build.",
-    ],
-    results: [
-      { value: "Real-time", label: "Face detection with capture gating" },
-      { value: "iOS + Android", label: "Cross-platform" },
-      { value: "Android", label: "Live on the Play Store" },
-    ],
-    stack: ["React Native", "TypeScript", "TensorFlow", "Python"],
-    links: { playStore: "https://play.google.com/store/apps/details?id=com.AhmedReFu.facesculptai" },
-    liveStatus: "live",
-    image: { src: "/work/facesculpt-ai.webp", width: 800, height: 533 },
-    featured: false,
-  },
-  {
     slug: "chatterbee",
     name: "ChatterBee",
     title: "ChatterBee: AAC communication and caregiver support",
